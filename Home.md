@@ -32,4 +32,4 @@ defstruct status: :ok,
 
 At certain points `content` becomes a list of nodes (e.g. `%Rez.AST.Card{}`, `%Rez.AST.Actor{}`, `%Rez.AST.Inventory{}`, ...) nodes.
 
-So an example would be a plugin that iterates all `%Rez.AST.Asset{}` content nodes and pre-processes the images to get them to conform to a certain format and annotate with extra metadata.
+So an example would be a pragma (e.g. `@pragma annotate_images`) to iterate all `%Rez.AST.Asset{}` content nodes and pre-processes the images to get them to conform to a certain format and annotate with extra metadata.
