@@ -7,7 +7,7 @@ Rez has a `@pragma` directive that can trigger custom behaviours. For example `@
 
 The idea is to allow writing a custom `@pragma` as a Lua script that can modify the `%Compilation{}`.
 
-...
+```
 defstruct status: :ok,
             game: nil,
             options: %{},
@@ -28,7 +28,7 @@ defstruct status: :ok,
             pragmas: [],
             progress: [],
             errors: []
-...
+```
 
 At certain points `content` becomes a list of nodes (e.g. `%Rez.AST.Card{}`, `%Rez.AST.Actor{}`, `%Rez.AST.Inventory{}`, ...) nodes.
 
